@@ -7,7 +7,7 @@ export const SAFE_READONLY = ['ls', 'cat', 'grep', 'find', 'stat', 'head', 'git'
 // the tools the work runs on. Their destructive forms are covered where it
 // counts, by checkGhDestructive for gh and by unwrapping `egc run`, which
 // executes whatever follows it, so the wrapped command is the one judged.
-export const SAFE_DEV = ['npm', 'npx', 'node', 'tsc', 'egc', 'gh'];
+export const SAFE_DEV = ['npm', 'npx', 'node', 'tsc', 'egc', 'gh', 'cargo', 'llama-server'];
 // dd/shred/truncate have no legitimate small/safe use in an agent workflow
 // (unlike e.g. chmod, which is mostly benign and only dangerous with
 // specific destructive flags — a blanket ban there would be a false-positive
